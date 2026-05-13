@@ -1,17 +1,8 @@
----
-title: Smart Emergency Evacuation System
-description: AI-powered pathfinding simulator for intelligent emergency evacuation using multiple algorithms
----
-
-<div align="center">
-
 # Smart Emergency Evacuation System
 
 **An AI-powered multi-agent pathfinding simulator for dynamic emergency evacuation**
 
 AI-based system that uses advanced search algorithms to guide agents through buildings during emergencies, with real-time fire spread and intelligent replanning.
-
-</div>
 
 ---
 
@@ -29,50 +20,17 @@ AI-based system that uses advanced search algorithms to guide agents through bui
 
 ## Technical Skills
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <div style="background-color: #3498db; padding: 20px; border-radius: 10px;">
-        <h3 style="color: white; margin: 0;">Algorithms</h3>
-        <p style="color: white;">A* Search | BFS | Dijkstra | Greedy Best-First</p>
-      </div>
-    </td>
-    <td align="center" width="50%">
-      <div style="background-color: #2ecc71; padding: 20px; border-radius: 10px;">
-        <h3 style="color: white; margin: 0;">Heuristics</h3>
-        <p style="color: white;">Manhattan | Euclidean | Diagonal</p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <div style="background-color: #e74c3c; padding: 20px; border-radius: 10px;">
-        <h3 style="color: white; margin: 0;">Simulation</h3>
-        <p style="color: white;">Multi-Agent | Dynamic Fire Spread | Real-time Replanning</p>
-      </div>
-    </td>
-    <td align="center" width="50%">
-      <div style="background-color: #f39c12; padding: 20px; border-radius: 10px;">
-        <h3 style="color: white; margin: 0;">Technologies</h3>
-        <p style="color: white;">Python 3.12 | Pygame | NumPy | Matplotlib</p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <div style="background-color: #9b59b6; padding: 20px; border-radius: 10px;">
-        <h3 style="color: white; margin: 0;">Data Processing</h3>
-        <p style="color: white;">JSON Map Loading | Performance Metrics | Data Visualization</p>
-      </div>
-    </td>
-    <td align="center" width="50%">
-      <div style="background-color: #1abc9c; padding: 20px; border-radius: 10px;">
-        <h3 style="color: white; margin: 0;">Graphics</h3>
-        <p style="color: white;">Procedural Sprites | Real-time Animation | Interactive UI</p>
-      </div>
-    </td>
-  </tr>
-</table>
+**Algorithms:** `A* Search` `BFS` `Dijkstra` `Greedy Best-First`
+
+**Heuristics:** `Manhattan` `Euclidean` `Diagonal`
+
+**Simulation:** `Multi-Agent` `Dynamic Fire Spread` `Real-time Replanning`
+
+**Technologies:** `Python 3.12` `Pygame` `NumPy` `Matplotlib`
+
+**Data Processing:** `JSON Map Loading` `Performance Metrics` `Data Visualization`
+
+**Graphics:** `Procedural Sprites` `Real-time Animation` `Interactive UI`
 
 ## Overview
 
@@ -294,16 +252,6 @@ Cell symbols:
 - `D` Door
 - `E` Exit
 - `F` Fire
-
-## Demo Tips for Viva
-
-- Start with the **Small Office** map and **A* (Manhattan)** for a clean introductory demo.
-- Switch to **Large Complex** to show coordination across rooms with multiple agents and fires.
-- **Click any agent** to display heuristic values as a heatmap — useful for explaining why A* explores fewer cells than BFS.
-- Use the **Step >** button to walk through ticks one at a time when explaining decision-making.
-- Compare **A* (Manhattan)** vs **A* (Euclidean)** on the same map — the heuristic landscape looks visibly different.
-- Run `benchmark.bat` ahead of time to generate `benchmark_results.txt` — open it as hard-numbers comparison.
-- Trails persist after agents evacuate — point at different colored trails to show "this is the route A1 took."
 
 ## Technical Details
 
