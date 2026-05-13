@@ -1,15 +1,78 @@
+---
+title: Smart Emergency Evacuation System
+description: AI-powered pathfinding simulator for intelligent emergency evacuation using multiple algorithms
+---
+
+<div align="center">
+
 # Smart Emergency Evacuation System
 
-AI-based pathfinding simulator for emergency evacuation, built for an AI course project.
+**An AI-powered multi-agent pathfinding simulator for dynamic emergency evacuation**
+
+AI-based system that uses advanced search algorithms to guide agents through buildings during emergencies, with real-time fire spread and intelligent replanning.
+
+</div>
+
+---
 
 ## Team
 
-- Daanial Tejani (24K-0671)
-- Bazil Uddin Khan (24K-0559)
-- Abdul Mannan (23K-0829)
+| Name | ID |
+|------|-----|
+| Daanial Tejani | 24K-0671 |
+| Bazil Uddin Khan | 24K-0559 |
+| Abdul Mannan | 23K-0829 |
 
-**Course:** AI
-**Instructor:** Riaz Ahmed
+**Course:** AI | **Instructor:** Riaz Ahmed
+
+---
+
+## Technical Skills
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <div style="background-color: #3498db; padding: 20px; border-radius: 10px;">
+        <h3 style="color: white; margin: 0;">Algorithms</h3>
+        <p style="color: white;">A* Search | BFS | Dijkstra | Greedy Best-First</p>
+      </div>
+    </td>
+    <td align="center" width="50%">
+      <div style="background-color: #2ecc71; padding: 20px; border-radius: 10px;">
+        <h3 style="color: white; margin: 0;">Heuristics</h3>
+        <p style="color: white;">Manhattan | Euclidean | Diagonal</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <div style="background-color: #e74c3c; padding: 20px; border-radius: 10px;">
+        <h3 style="color: white; margin: 0;">Simulation</h3>
+        <p style="color: white;">Multi-Agent | Dynamic Fire Spread | Real-time Replanning</p>
+      </div>
+    </td>
+    <td align="center" width="50%">
+      <div style="background-color: #f39c12; padding: 20px; border-radius: 10px;">
+        <h3 style="color: white; margin: 0;">Technologies</h3>
+        <p style="color: white;">Python 3.12 | Pygame | NumPy | Matplotlib</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <div style="background-color: #9b59b6; padding: 20px; border-radius: 10px;">
+        <h3 style="color: white; margin: 0;">Data Processing</h3>
+        <p style="color: white;">JSON Map Loading | Performance Metrics | Data Visualization</p>
+      </div>
+    </td>
+    <td align="center" width="50%">
+      <div style="background-color: #1abc9c; padding: 20px; border-radius: 10px;">
+        <h3 style="color: white; margin: 0;">Graphics</h3>
+        <p style="color: white;">Procedural Sprites | Real-time Animation | Interactive UI</p>
+      </div>
+    </td>
+  </tr>
+</table>
 
 ## Overview
 
